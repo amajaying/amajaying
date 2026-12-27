@@ -47,7 +47,7 @@ ChatGPT · Claude · Cursor · Figma AI · AI-assisted prototyping
 ## 🚀 Selected Work
 
 **UXMagic.ai** · AI / SaaS  
-**SEOSorted.ai** · AI / SaaS  
+**Ferrel (formerly SEO Sorted)** · AI / SaaS  
 **June Dating (Nas Daily)** · AI / Mobile App  
 **Kitsa.ai** · Clinical Trials / SaaS  
 **Hevo Data** · Data / SaaS  
